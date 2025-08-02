@@ -1,0 +1,28 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 12px;
+}
+
+.page-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #032541;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.page-btn:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+@media screen and (max-width: 480px) {
+  .page-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
